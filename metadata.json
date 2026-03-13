@@ -1,0 +1,5 @@
+{
+  "name": "EduVendas AO",
+  "description": "Plataforma angolana para venda de cursos em vídeo, eBooks e conteúdos digitais com pagamentos locais.",
+  "requestFramePermissions": ["geolocation"]
+}
